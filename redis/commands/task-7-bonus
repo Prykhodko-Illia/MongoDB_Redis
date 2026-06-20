@@ -1,0 +1,5 @@
+ZADD sales_leaderboard 150 "product:A" 420 "product:B" 85 "product:C" 610 "product:D" 315 "product:E"
+
+ZREVRANGE sales_leaderboard 0 -1 WITHSCORES
+
+ZREVRANGE sales_leaderboard 0 0 WITHSCORES

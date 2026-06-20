@@ -1,0 +1,7 @@
+
+SADD product_tags "electronics" "gadget" "wireless" "gaming" "office" "usb" "rechargeable" "tech" "gaming"
+
+SMEMBERS product_tags
+
+SISMEMBER product_tags "gaming"
+SISMEMBER product_tags "netanyahu"

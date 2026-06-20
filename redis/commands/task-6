@@ -1,0 +1,5 @@
+SET cache:product:1001 '{"id": 1001, "name": "Smart Watch", "price": 199.99}' EX 120
+
+GET cache:product:1001
+
+TTL cache:product:1001

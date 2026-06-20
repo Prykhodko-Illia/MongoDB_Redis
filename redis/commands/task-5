@@ -1,0 +1,6 @@
+SET featured_product "Great Island"
+
+EXPIRE featured_product 60
+
+GET featured_product
+TTL featured_product

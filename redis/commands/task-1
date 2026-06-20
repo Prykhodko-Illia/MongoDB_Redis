@@ -1,0 +1,10 @@
+
+SET product:1:name "Wireless Mouse"
+SET product:1:price 29.99
+SET product:1:category "Electronics"
+
+
+
+GET product:1:name
+GET product:1:price
+GET product:1:category

@@ -1,0 +1,7 @@
+
+
+
+HSET product:2 name "Mechanical Keyboard" price 89.99 category "Electronics" stock 15
+
+
+HGETALL product:2
